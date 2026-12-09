@@ -1,158 +1,111 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Contact | Keroni Frederick</title>
-
-    <!-- Link to CSS -->
+    <title>Keroni Frederick | Contact</title>
     <link rel="stylesheet" href="css/style.css">
-
 </head>
-
 <body>
 
-    <
-
+    <!-- Header and navigation -->
     <header>
         <nav class="navbar">
-
-            <a href="index.html" class="logo">KF<span>.</span></a>
+            <a href="index.html" class="logo">Keroni.</a>
 
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
                 <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="contact.html" class="active">Contact</a></li>
+                <li><a class="active" href="contact.html">Contact</a></li>
             </ul>
-
         </nav>
     </header>
 
-
-    
-
     <main class="page-container">
 
+        <!-- Contact heading -->
         <section class="page-heading">
-
             <p class="tag">GET IN TOUCH</p>
-
-            <h1>Contact <span>Me</span></h1>
-
-            <p>
-                Have a question or want to connect?
-                Feel free to reach out.
-            </p>
-
+            <h1>Contact Me</h1>
+            <p>Feel free to reach out using the information below.</p>
         </section>
-
-
-        
 
         <section class="contact-content">
 
-
-            
-
+            <!-- Contact information -->
             <div class="contact-info">
-
-              
-
-                <div class="contact-detail">
-
-                    <h3>Phone Number</h3>
-
-                    <p>
-                        <a href="tel:+14734200645">
-                            +1 (473) 420-0645
-                        </a>
-                    </p>
-
-                </div>
-
+                <h2>My Information</h2>
 
                 <div class="contact-detail">
-
-                    <h3>Email Address</h3>
-
+                    <h3>Email</h3>
                     <p>
                         <a href="mailto:keronifrederick08@gmail.com">
                             keronifrederick08@gmail.com
                         </a>
                     </p>
-
                 </div>
-
 
                 <div class="contact-detail">
-
-                    <h3>Location</h3>
-
-                    <p>Grenada, Caribbean</p>
-
+                    <h3>Phone</h3>
+                    <p>
+                        <a href="tel:+14734200645">
+                            +1 (473) 420-0645
+                        </a>
+                    </p>
                 </div>
 
+                <div class="contact-detail">
+                    <h3>Location</h3>
+                    <p>Grenada, Caribbean</p>
+                </div>
             </div>
 
-
-            
+            <!-- Contact form -->
             <div class="contact-form">
-
                 <h2>Send a Message</h2>
 
                 <form action="#" method="post">
 
+                    <label for="name">Your Name</label>
                     <input
                         type="text"
+                        id="name"
                         name="name"
-                        placeholder="Your Name"
-                        required
-                    >
+                        placeholder="Enter your name"
+                        required>
 
+                    <label for="email">Your Email</label>
                     <input
                         type="email"
+                        id="email"
                         name="email"
-                        placeholder="Your Email"
-                        required
-                    >
+                        placeholder="Enter your email"
+                        required>
 
+                    <label for="message">Your Message</label>
                     <textarea
+                        id="message"
                         name="message"
-                        placeholder="Write your message here..."
-                        rows="6"
-                        required
-                    ></textarea>
+                        rows="5"
+                        placeholder="Write your message"
+                        required></textarea>
 
-                    <button type="submit" class="btn">
-                        Send Message
-                    </button>
+                    <button type="submit" class="btn">Send Message</button>
 
                 </form>
 
                 <p class="form-note">
-                    Thank you for visiting my personal portfolio!
+                    This is a demonstration form and does not send messages yet.
                 </p>
-
             </div>
 
         </section>
-
     </main>
 
-
-    
-
     <footer>
-
-        <p>
-            &copy; 2026 Keroni Frederick.
-            All Rights Reserved.
-        </p>
-
+        <p>&copy; 2026 Keroni Frederick. All Rights Reserved.</p>
     </footer>
 
 </body>
