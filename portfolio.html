@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Keroni Frederick | Portfolio</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
-    <!-- Header and navigation -->
     <header>
         <nav class="navbar">
             <a href="index.html" class="logo">Keroni.</a>
@@ -20,19 +20,39 @@
                 <li><a class="active" href="portfolio.html">Portfolio</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <div class="nav-tools">
+                <span id="digitalClock" class="digital-clock"></span>
+                <button id="themeButton" class="theme-button" type="button">
+                    Light Mode
+                </button>
+            </div>
         </nav>
     </header>
 
     <main class="page-container">
 
-        <!-- Portfolio heading -->
         <section class="page-heading">
             <p class="tag">MY WORK AND EXPERIENCES</p>
             <h1>My Portfolio</h1>
             <p>Some of my interests and experiences.</p>
         </section>
 
-        <!-- Portfolio items -->
+        <!-- JavaScript portfolio search -->
+        <section class="search-section">
+            <label for="portfolioSearch">Search my portfolio:</label>
+
+            <input
+                type="text"
+                id="portfolioSearch"
+                placeholder="Search for robotics, basketball, photography..."
+            >
+
+            <p id="searchMessage" aria-live="polite">
+                Showing all portfolio items.
+            </p>
+        </section>
+
         <section class="projects">
 
             <article class="project-card">
@@ -91,7 +111,6 @@
                 </div>
             </article>
 
-            <!-- Externally hosted image -->
             <article class="project-card">
                 <img
                     src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=800"
@@ -113,6 +132,10 @@
                     </p>
                 </div>
             </article>
+
+            <p id="noResults" class="no-results" hidden>
+                No matching portfolio items were found.
+            </p>
 
         </section>
     </main>

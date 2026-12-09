@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Keroni Frederick | Home</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
-    <!-- Header and navigation -->
     <header>
         <nav class="navbar">
             <a href="index.html" class="logo">Keroni.</a>
@@ -20,12 +20,19 @@
                 <li><a href="portfolio.html">Portfolio</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <div class="nav-tools">
+                <span id="digitalClock" class="digital-clock"></span>
+                <button id="themeButton" class="theme-button" type="button">
+                    Light Mode
+                </button>
+            </div>
         </nav>
     </header>
 
     <main>
-        <!-- Introduction section -->
         <section class="hero">
+
             <div class="hero-text">
                 <p class="tag">WELCOME TO MY WEBSITE</p>
 
@@ -43,12 +50,21 @@
                 </div>
             </div>
 
-            <div class="hero-image">
-                <img src="images/me.jpeg" alt="Portrait of Keroni Frederick">
+            <!-- JavaScript image slideshow -->
+            <div class="hero-image slideshow">
+                <img id="slideshowImage" src="images/me.jpeg"
+                     alt="Portrait of Keroni Frederick">
+
+                <div class="slideshow-buttons">
+                    <button id="previousSlide" type="button">Previous</button>
+                    <button id="nextSlide" type="button">Next</button>
+                </div>
+
+                <p id="slideNumber">Image 1 of 4</p>
             </div>
+
         </section>
 
-        <!-- Welcome section -->
         <section class="welcome-section">
             <h2>Welcome to My Portfolio</h2>
 
@@ -60,7 +76,6 @@
         </section>
     </main>
 
-    <!-- Footer -->
     <footer>
         <p>&copy; 2026 Keroni Frederick. All Rights Reserved.</p>
     </footer>
