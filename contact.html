@@ -6,10 +6,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Keroni Frederick | Contact</title>
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
 </head>
 <body>
 
-    <!-- Header and navigation -->
     <header>
         <nav class="navbar">
             <a href="index.html" class="logo">Keroni.</a>
@@ -20,12 +20,18 @@
                 <li><a href="portfolio.html">Portfolio</a></li>
                 <li><a class="active" href="contact.html">Contact</a></li>
             </ul>
+
+            <div class="nav-tools">
+                <span id="digitalClock" class="digital-clock"></span>
+                <button id="themeButton" class="theme-button" type="button">
+                    Light Mode
+                </button>
+            </div>
         </nav>
     </header>
 
     <main class="page-container">
 
-        <!-- Contact heading -->
         <section class="page-heading">
             <p class="tag">GET IN TOUCH</p>
             <h1>Contact Me</h1>
@@ -34,7 +40,6 @@
 
         <section class="contact-content">
 
-            <!-- Contact information -->
             <div class="contact-info">
                 <h2>My Information</h2>
 
@@ -62,7 +67,6 @@
                 </div>
             </div>
 
-            <!-- Contact form -->
             <div class="contact-form">
                 <h2>Send a Message</h2>
 
@@ -89,8 +93,15 @@
                         id="message"
                         name="message"
                         rows="5"
+                        maxlength="300"
                         placeholder="Write your message"
                         required></textarea>
+
+                    <!-- JavaScript character counter -->
+                    <p id="characterCount" class="character-count"
+                       aria-live="polite">
+                        0 / 300 characters
+                    </p>
 
                     <button type="submit" class="btn">Send Message</button>
 
